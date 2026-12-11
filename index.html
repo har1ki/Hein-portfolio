@@ -1,0 +1,153 @@
+<!doctype html>
+<!-- Website Template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Personal Portfolio</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css" media="screen and (max-width : 568px)">
+	<script type="text/javascript" src="js/mobile.js"></script>
+</head>
+<body>
+	<div id="header">
+		<a href="index.html" class="logo">
+			<h1> MY PORTFOLIO</h1>
+		</a>
+		<ul id="navigation">
+			<li class="selected">
+				<a href="index.html">home</a>
+			</li>
+			<li>
+				<a href="about.html">About Me</a>
+			</li>
+			<li>
+				<a href="gallery.html">My Gallery</a>
+			</li>
+			<li>
+				<a href="blog.html">My Interests</a>
+			</li>
+			<li>
+				<a href="contact.html">contact</a>
+			</li>
+		</ul>
+	</div>
+	<div id="body">
+
+    <!-- MY PERSONAL INTRODUCTION -->
+    <div id="featured">
+
+        <img src="images/profile.jpg" alt="My profile photo">
+
+        <div>
+            <h2>Hello! I'm Hein Si</h2>
+
+            <span>Welcome to my personal portfolio website.</span>
+            <span>I am a university student who loves drawing</span>
+            <span>new things, music and sports.</span>
+
+            <a href="about.html" class="more">About Me</a>
+        </div>
+
+    </div>
+
+    <!-- MY PERSONAL INTERESTS -->
+    <ul>
+
+        <li>
+            <a href="gallery.html">
+                <img src="images/interest1.jpg" alt="My first interest">
+                <span>My Hobbies</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="gallery.html">
+                <img src="images/interest2.jpg" alt="My second interest">
+                <span>My Interests</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="gallery.html">
+                <img src="images/interest3.jpg" alt="My third interest">
+                <span>My Activities</span>
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+	<!-- MY JAVASCRIPT INTERACTIVE FEATURE -->
+<div class="my-interactive-section">
+
+    <h2>Let's Get to Know You!</h2>
+
+    <p>What is your name?</p>
+
+    <input type="text"
+           id="visitorName"
+           placeholder="Enter your name">
+
+    <button onclick="greetVisitor()">
+        Say Hello
+    </button>
+
+    <p id="greetingResult"></p>
+
+</div>
+
+<script>
+function greetVisitor() {
+
+    let name = document.getElementById("visitorName").value.trim();
+
+    if (name === "") {
+        document.getElementById("greetingResult").innerHTML =
+            "Please enter your name!";
+    } else {
+        document.getElementById("greetingResult").innerHTML =
+            "Hello, " + name +
+            "! Thank you for visiting my portfolio!";
+    }
+
+}
+</script>
+<!-- ORIGINAL TEMPLATE REFERENCE -->
+<div class="template-reference">
+
+    <p>Original Website Template:</p>
+
+    <a href="https://freewebsitetemplates.com/preview/mustacheenthusiast/index.html"
+       target="_blank">
+       View Original Template
+    </a>
+
+</div>
+<div id="footer">
+    <div>
+
+        <p>
+            Student ID: 26224520
+        </p>
+
+        <p>
+            Name: Hein Si
+        </p>
+
+        <p>
+            Personal Portfolio Website
+        </p>
+
+    </div>
+</div>
+
+
+<script>
+window.onload = function() {
+    alert("Welcome to my personal portfolio website!");
+};
+</script>
+
+</body>
+</html>
